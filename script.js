@@ -163,7 +163,7 @@
       desc: 'Enter your private password',
       placeholder: 'Enter private password',
       inputType: 'password',
-      expected: 'minu 2009'
+      expected: 'minu2009'
     },
     {
       stage: 2,
@@ -190,14 +190,14 @@
       desc: 'Enter your additional verification code',
       placeholder: 'Enter additional verification code',
       inputType: 'password',
-      expected: 'minudarkcode01'
+      expected: 'additionalminu'
     },
     {
       stage: 5,
       badge: 'STAGE 5 VERIFICATION',
       title: 'Stage 5 confirmation challenge',
-      desc: 'Enter your confirmation verification link.www',
-      placeholder: 'Enter confirmation verification link.www',
+      desc: 'Enter your confirmation verification link_www',
+      placeholder: 'Enter confirmation verification link_www',
       inputType: 'text',
       expected: 'linkminuwww'
     },
